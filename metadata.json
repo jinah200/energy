@@ -1,0 +1,8 @@
+{
+  "name": "자원 순환 탐구실 — 초등 5학년 과학 자원 효율 이용 조사",
+  "description": "한국순환자원유통지원센터(KORA) 기준 포장재별 재활용 과정과 생활 속 자원 절약 방법을 초등학교 5학년 수준으로 검색·탐구하고, 실험관찰 활동 2를 작성·발표하는 과학 탐구 웹앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
